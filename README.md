@@ -59,6 +59,7 @@ Please go to the [**Releases**](../../releases) page to download the latest vers
 1. 在您的设备上打开本应用程序。
 2. 开启您的 BMD 蓝牙遥控器，并使其进入配对模式。
 3. 按照屏幕上的提示完成配对过程。
+<img width="538" height="723" alt="2" src="https://github.com/user-attachments/assets/6bcdc74b-fe64-4ed7-8543-f7212e36f78a" />
 
 ---
 
